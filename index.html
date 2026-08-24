@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — ChaarPaisa</title>
+<style>
+  :root {
+    --bg: #FFFDF7; --surface: #FFFFFF; --text: #1A237E; --muted: #5C6BC0;
+    --green: #138808; --saffron: #FF9933; --border: #E8E0D0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121212; --surface: #1E1E1E; --text: #FFFFFF; --muted: #B0BEC5;
+      --green: #1DB954; --saffron: #FFB366; --border: #333333;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2rem 1rem 4rem;
+    background: var(--bg); color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.65; font-size: 17px;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  header {
+    border-bottom: 3px solid var(--green);
+    padding-bottom: 1rem; margin-bottom: 2rem;
+  }
+  .brand { font-size: 1.6rem; font-weight: 700; letter-spacing: -0.01em; }
+  .brand .a { color: var(--saffron); }
+  .brand .b { color: var(--green); }
+  h1 { font-size: 1.5rem; margin: 0.4rem 0 0.2rem; }
+  .updated { color: var(--muted); font-size: 0.9rem; margin: 0; }
+  h2 { font-size: 1.2rem; margin-top: 2.5rem; border-left: 4px solid var(--saffron); padding-left: 0.6rem; }
+  h3 { font-size: 1.02rem; margin-top: 1.6rem; color: var(--muted); }
+  .lede {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 12px; padding: 1rem 1.2rem; margin: 1.5rem 0;
+  }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.95rem; display: block; overflow-x: auto; }
+  th, td { text-align: left; padding: 0.6rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  code { background: var(--surface); border: 1px solid var(--border); border-radius: 4px; padding: 0.1rem 0.35rem; font-size: 0.88em; }
+  a { color: var(--green); overflow-wrap: break-word; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="brand"><span class="a">Chaar</span><span class="b">Paisa</span></div>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 18 August 2026</p>
+</header>
+
+<p>ChaarPaisa (&ldquo;the app&rdquo;) is an income and expense tracker for Android, published by Ramdas Gat (&ldquo;we&rdquo;, &ldquo;us&rdquo;). This policy explains what the app does with your information.</p>
+
+<div class="lede">
+  <strong>The short version:</strong> ChaarPaisa has no account, no login and no server of ours. Your financial records are created and stored on your own phone. We never receive them.
+</div>
+
+<h2>1. Information that stays on your device</h2>
+<p>Everything below is written to a private database inside the app&rsquo;s own storage. It is not uploaded to us, and no other app on your phone can read it:</p>
+<ul>
+  <li>Transactions &mdash; amount, date, type, category, note, payment mode</li>
+  <li>Details taken from bank SMS &mdash; UPI ID, reference number, the last digits of an account number, available balance, and the other person&rsquo;s name where the message contains it</li>
+  <li>Categories you create and the UPI-sender-to-category rules you build up</li>
+  <li>Receipt images and PDFs you attach</li>
+  <li>Assets, liabilities, credit cards, subscriptions, recurring entries and budgets</li>
+  <li>Your settings, chosen language, and your app PIN (stored as a one-way hash)</li>
+  <li>Raw bank SMS text, kept for <strong>10 days</strong> to help diagnose parsing problems, then deleted automatically</li>
+</ul>
+<p>Uninstalling the app deletes all of it.</p>
+
+<h2>2. SMS permission &mdash; what we do and do not do</h2>
+<p>ChaarPaisa requests <code>RECEIVE_SMS</code> and <code>READ_SMS</code> for <strong>one purpose only</strong>: to recognise bank, UPI and payment messages so that transactions are recorded for you automatically. On Google Play&rsquo;s permitted-use list this is the <em>SMS-based money management</em> use case.</p>
+<ul>
+  <li>Messages are read and interpreted <strong>entirely on your phone</strong>.</li>
+  <li><strong>No SMS content is transmitted to us or to anyone else at any time.</strong></li>
+  <li>The app looks only for transaction messages. It has no interest in and makes no separate use of personal conversations.</li>
+  <li>Granting SMS access is <strong>optional</strong>. Deny it and every other part of the app still works &mdash; you simply add entries yourself.</li>
+</ul>
+<p>The one exception is entirely under your control: if you choose <em>Report Unmatched SMS</em> or <em>Report a bug</em>, the app opens a Google Form in your browser with a message you can read and edit before sending. Nothing is submitted unless you tap Submit yourself. See section 3.</p>
+
+<h2>3. Information that leaves your device</h2>
+<p>The app is usable fully offline. These are the only cases where data goes out, and who receives it:</p>
+
+<h3>a) Advertising &mdash; Google AdMob</h3>
+<p>Free installations display ads supplied by Google AdMob. To serve them, Google may collect your advertising ID, IP address, coarse device and app information, and ad interaction data. We never see your financial records through this, and AdMob receives none of them.</p>
+<p>In the European Economic Area and the UK, a consent form appears before any personalised ad is requested. Buying the one-time &ldquo;Remove ads forever&rdquo; option, or earning ad-free days, stops ads being requested at all.</p>
+<p>Google&rsquo;s handling of this data: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+
+<h3>b) Purchases &mdash; Google Play Billing</h3>
+<p>The &ldquo;Remove ads forever&rdquo; purchase is processed entirely by Google Play. We never receive your card, UPI or payment details &mdash; only whether the purchase is active on your device.</p>
+
+<h3>c) Ratings &mdash; Google Play In-App Review</h3>
+<p>If you rate the app, your review goes to Google Play under Google&rsquo;s terms.</p>
+
+<h3>d) Bank message patterns &mdash; GitHub</h3>
+<p>The app periodically downloads an updated list of bank SMS formats so that newly supported banks work without an app update. This is a <strong>download only</strong>; nothing about you or your messages is sent. The host (GitHub) can see your IP address, as with any web request.</p>
+
+<h3>e) Feedback you choose to send &mdash; Google Forms</h3>
+<p>If you open <em>Report a bug</em>, <em>Report Unmatched SMS</em> or <em>Send feedback</em>, the app builds a Google Forms link pre-filled with what you typed, your optional star rating, your device model and Android version, and the app version. It opens in your browser and <strong>you</strong> decide whether to submit it. The app never posts anything on its own. If you paste an SMS into that form, you are choosing to share that text with us.</p>
+
+<h2>4. Backups you create</h2>
+<p><em>Backup Data</em> produces an encrypted, password-protected file. You choose where it goes &mdash; your own storage, Google Drive, WhatsApp, email or anywhere else. Once you place that file somewhere, it is governed by that service&rsquo;s terms, not ours. We never receive it. <strong>If you lose the password, the backup cannot be recovered &mdash; not even by us.</strong></p>
+
+<h2>5. Permissions and why each one is needed</h2>
+<table>
+  <tr><th>Permission</th><th>Why</th></tr>
+  <tr><td><code>RECEIVE_SMS</code>, <code>READ_SMS</code></td><td>Detect bank and UPI transaction messages to record them automatically (optional)</td></tr>
+  <tr><td><code>INTERNET</code></td><td>Serve ads, process the purchase, and download bank message patterns</td></tr>
+  <tr><td><code>CAMERA</code></td><td>Photograph a receipt to attach to a transaction (only when you tap it)</td></tr>
+  <tr><td><code>POST_NOTIFICATIONS</code></td><td>Alert you about a captured payment or a due reminder</td></tr>
+  <tr><td><code>VIBRATE</code></td><td>Feedback while typing your PIN</td></tr>
+  <tr><td><code>USE_BIOMETRIC</code></td><td>Unlock the app with a fingerprint or face, if you enable it</td></tr>
+  <tr><td><code>WAKE_LOCK</code></td><td>Finish processing an incoming SMS while the screen is off</td></tr>
+  <tr><td><code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code> (older Android only)</td><td>Save and reopen backup and export files</td></tr>
+</table>
+<p>The Google Mobile Ads SDK adds a few permissions of its own &mdash; such as network state and advertising-services access &mdash; which Android lists under the app. They are used by Google to deliver ads, as described in section 3(a), and disappear from use once ads are removed.</p>
+
+<h2>6. Selling and sharing</h2>
+<p>We do not sell your personal information. We do not share your financial records with anyone, because we never hold them.</p>
+
+<h2>7. Children</h2>
+<p>ChaarPaisa is a personal finance tool intended for adults. It is not directed at children under 13, and we do not knowingly collect information from them.</p>
+
+<h2>8. Security</h2>
+<p>Your records sit in the app&rsquo;s private storage, which Android keeps isolated from other apps. You can add a PIN lock and biometric unlock. Backup files are encrypted with the password you set. No system is perfectly secure, but because your data never reaches a server of ours, there is no central database of ChaarPaisa users&rsquo; finances to be breached.</p>
+
+<h2>9. Your choices</h2>
+<ul>
+  <li>Deny or revoke SMS access in Android Settings &rarr; Apps &rarr; ChaarPaisa &rarr; Permissions, at any time</li>
+  <li>Delete any transaction, or all of them, from inside the app</li>
+  <li>Uninstall to erase everything the app holds</li>
+  <li>Remove ads to stop ad requests entirely</li>
+  <li>Reset your advertising ID in Android Settings &rarr; Privacy &rarr; Ads</li>
+</ul>
+
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, the date at the top changes with it, and the current version will always be at this address.</p>
+
+<h2>11. Contact</h2>
+<p>Questions or requests about privacy:<br>
+<strong>Email: <a href="mailto:ramdasgat@gmail.com">ramdasgat@gmail.com</a></strong></p>
+
+<footer>ChaarPaisa &mdash; Income &amp; Expense Tracker &middot; Package <code>com.chaarpaisa</code></footer>
+</main>
+</body>
+</html>
